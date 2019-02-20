@@ -15,7 +15,7 @@ Disabling quick move:
 Navigation
 -----
 
-## [Usage]()
+## [Usage](https://github.com/AustereTony-MCMods/NMQM/wiki/Usage)
 
 Technical Information
 -----
