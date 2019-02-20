@@ -16,7 +16,7 @@ Usage
 
 Type "/nmqm help" to see available commands with description. Here some examples:
 
-# Disabling Quick Moving
+### Disabling Quick Moving
 
 1. While in game type command "/nmqm enable-conf" ("enable" before ver: 1.2.0) to enable configuration mode. Any changes can only be applied if configuration mode is enabled.
 2. Open container and click any slot. You will recieve chat message with container name.
@@ -24,7 +24,7 @@ Type "/nmqm help" to see available commands with description. Here some examples
 4. Use "/nmqm save" to save changes. All changes will be applied immeadetely and synced with all players online.
 5. Don't forget "/nmqm disable-conf" ("disable" before ver: 1.2.0) to disable configuration mode.
 
-# Enabling Quick Moving
+### Enabling Quick Moving
 
 If you need to enable quick moving in previously listed container:
 
